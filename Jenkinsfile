@@ -44,9 +44,9 @@ pipeline {
                 echo 'Stage 4: Deploying application...'
                 script {
                     if (isUnix()) {
-                        sh 'echo "Application deployed!"'
+                        sh 'echo "Application v2 deployed!"'
                     } else {
-                        bat 'echo Application deployed!'
+                        bat 'echo Application v2 deployed!'
                     }
                 }
             }
